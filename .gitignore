@@ -1,0 +1,16 @@
+# Environments
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Project specific
+uploads/*
+legal_data/
+!legal_data/legal_reference.txt
+
+# OS files
+.DS_Store
+Thumbs.db
